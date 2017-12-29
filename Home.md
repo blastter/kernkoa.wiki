@@ -1,0 +1,15 @@
+# Welcome to the KernKoa wiki!
+## Road Map to KernKoa
+### Ready:
+- Working scripts to make it work.
+- Preconfigured version.
+- Installation Script.
+- Installation README.
+### Pendent
+- Basic Examples.
+- Complex Examples.
+-- With Databases.
+- Applications.
+- Modules.
+## Future
+1. gevent with redis integration to execute async tasks (already implemented in python 2 but this version of kenkoa for python 3 I'm still working on it).
