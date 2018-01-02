@@ -13,3 +13,4 @@
 - Modules.
 ## Future
 1. gevent with redis integration to execute async tasks (already implemented in python 2 but this version of kenkoa for python 3 I'm still working on it).
+2. Infinite path (Currently only four levels).
