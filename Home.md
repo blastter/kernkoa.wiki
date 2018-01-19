@@ -13,5 +13,7 @@
 - [ ] Applications.
 - [ ] Modules.
 ## Future
-1. [ ] celery with redis integration to execute async tasks (already implemented in python 2 but this version of kenkoa for python 3 I'm still working on it)(95% implemented, examples and concepts (Async is complex with celery)).
+1. [x] celery with redis integration to execute async tasks (already implemented in python 2 but this version of kenkoa for python 3 I'm still working on it)(95% implemented, examples and concepts (Async is complex with celery)).
+2. [ ] Easy file upload and download support
+
 
